@@ -6,13 +6,14 @@ METHOD:PUBLISH
 X-WR-CALNAME:Earnings Calendar 财报日历
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:WRLgDbeJZtwHymHV9pIue
+UID:Tp_XDsgbVsJhcMpx9G2Dc
 SUMMARY:百度 发布财报
-DTSTAMP:20261213T193052Z
+DTSTAMP:20261214T212854Z
 DTSTART;VALUE=DATE:20261116
-DESCRIPTION:财务季度：Sep/2026。\n代码：BIDU，公司：百度，行业: 互联网。\n预计每股收益: $0.57，当前市值: $25
-	\,158\,281\,200。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=BIDU \n在富途查
-	看：https://www.futunn.com/hk/stock/BIDU-US 
+DESCRIPTION:财务季度：Sep/2026。\n代码：BIDU，公司：百度，
+	行业: 互联网。\n预计每股收益: $0.57，当前市值: $25\,158\,
+	281\,200。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=BIDU
+	 \n在富途查看：https://www.futunn.com/hk/stock/BIDU-US 
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 BEGIN:VALARM
@@ -22,13 +23,14 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:6y2qQLRgsYvxh2OiWf2iL
+UID:CgnnACuUGkmhKb4jGKu22
 SUMMARY:小鹏汽车 发布财报
-DTSTAMP:20261213T193052Z
+DTSTAMP:20261214T212854Z
 DTSTART;VALUE=DATE:20261116
-DESCRIPTION:财务季度：Sep/2026。\n代码：XPEV，公司：小鹏汽车，行业: 汽车。\n预计每股收益: ，当前市值: $9\,264
-	\,538\,600。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=XPEV \n在富途查看：htt
-	ps://www.futunn.com/hk/stock/XPEV-US 
+DESCRIPTION:财务季度：Sep/2026。\n代码：XPEV，公司：小鹏汽
+	车，行业: 汽车。\n预计每股收益: ，当前市值: $9\,264\,538
+	\,600。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=XPEV \n
+	在富途查看：https://www.futunn.com/hk/stock/XPEV-US 
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 BEGIN:VALARM
@@ -38,13 +40,14 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:yuQnujMPurNmtvDmyTPww
+UID:JHu2GpAYv0WpCY2Earhkk
 SUMMARY:WORKDAY 发布财报
-DTSTAMP:20261213T193052Z
+DTSTAMP:20261214T212854Z
 DTSTART;VALUE=DATE:20261124
-DESCRIPTION:财务季度：Oct/2026。\n代码：WDAY，公司：WORKDAY，行业: NA。\n预计每股收益: $1.28，当前市值:
-	 $43\,194\,429\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=WDAY \n
-	在富途查看：https://www.futunn.com/hk/stock/WDAY-US 
+DESCRIPTION:财务季度：Oct/2026。\n代码：WDAY，公司：WORKDAY，
+	行业: NA。\n预计每股收益: $1.28，当前市值: $43\,194\,429\,00
+	0。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=WDAY \n在
+	富途查看：https://www.futunn.com/hk/stock/WDAY-US 
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 BEGIN:VALARM
@@ -54,13 +57,14 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:r44SRiLekCN40CfAkQxvS
+UID:wBY1Jfz8rUfoYsfUcjH_z
 SUMMARY:理想汽车 发布财报
-DTSTAMP:20261213T193052Z
+DTSTAMP:20261214T212854Z
 DTSTART;VALUE=DATE:20261125
-DESCRIPTION:财务季度：Sep/2026。\n代码：LI，公司：理想汽车，行业: 汽车。\n预计每股收益: ($0.08)，当前市值: $1
-	0\,456\,837\,100。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=LI \n在富途查看
-	：https://www.futunn.com/hk/stock/LI-US 
+DESCRIPTION:财务季度：Sep/2026。\n代码：LI，公司：理想汽车
+	，行业: 汽车。\n预计每股收益: ($0.08)，当前市值: $10\,456
+	\,837\,100。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=LI
+	 \n在富途查看：https://www.futunn.com/hk/stock/LI-US 
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 BEGIN:VALARM
@@ -70,13 +74,14 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:e57hS2r86qcKYn7mwImQ8
+UID:W8CDODHWB7P2XQ5TNl7cY
 SUMMARY:蔚来 发布财报
-DTSTAMP:20261213T193052Z
+DTSTAMP:20261214T212854Z
 DTSTART;VALUE=DATE:20261201
-DESCRIPTION:财务季度：Sep/2026。\n代码：NIO，公司：蔚来，行业: 汽车。\n预计每股收益: ($0.03)，当前市值: $7\
-	,241\,377\,800。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=NIO \n在富途查看：
-	https://www.futunn.com/hk/stock/NIO-US 
+DESCRIPTION:财务季度：Sep/2026。\n代码：NIO，公司：蔚来，
+	行业: 汽车。\n预计每股收益: ($0.03)，当前市值: $7\,241\,37
+	7\,800。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=NIO \n
+	在富途查看：https://www.futunn.com/hk/stock/NIO-US 
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 BEGIN:VALARM
@@ -86,12 +91,13 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:SCG2pfmu27X1HaU7ItwO9
+UID:Dq6kln-Xy5HebZR8T9uvZ
 SUMMARY:ASANA 发布财报
-DTSTAMP:20261213T193052Z
+DTSTAMP:20261214T212854Z
 DTSTART;VALUE=DATE:20261201
-DESCRIPTION:财务季度：Oct/2026。\n代码：ASAN，公司：ASANA，行业: NA。\n预计每股收益: ($0.17)，当前市值:
-	 $2\,175\,216\,130。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=ASAN \n在
+DESCRIPTION:财务季度：Oct/2026。\n代码：ASAN，公司：ASANA，
+	行业: NA。\n预计每股收益: ($0.17)，当前市值: $2\,175\,216\,1
+	30。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=ASAN \n在
 	富途查看：https://www.futunn.com/hk/stock/ASAN-US 
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -102,13 +108,14 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:d92BbrTI8JroGmDouUomd
+UID:HJ4Qv9JjvOwykRorhW284
 SUMMARY:SALESFORCE 发布财报
-DTSTAMP:20261213T193052Z
+DTSTAMP:20261214T212854Z
 DTSTART;VALUE=DATE:20261202
-DESCRIPTION:财务季度：Oct/2026。\n代码：CRM，公司：SALESFORCE，行业: NA。\n预计每股收益: $2.41，当前市
-	值: $158\,320\,509\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=CRM 
-	\n在富途查看：https://www.futunn.com/hk/stock/CRM-US 
+DESCRIPTION:财务季度：Oct/2026。\n代码：CRM，公司：SALESFORCE
+	，行业: NA。\n预计每股收益: $2.41，当前市值: $158\,320\,509
+	\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=CRM \n
+	在富途查看：https://www.futunn.com/hk/stock/CRM-US 
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 BEGIN:VALARM
@@ -118,13 +125,14 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:AmrOxhpnLo1N3_AlMw0p9
+UID:hwUv0LTJ_Af-haAPw1YFz
 SUMMARY:C3.ai 发布财报
-DTSTAMP:20261213T193052Z
+DTSTAMP:20261214T212854Z
 DTSTART;VALUE=DATE:20261202
-DESCRIPTION:财务季度：Oct/2026。\n代码：AI，公司：C3.ai，行业: 软件。\n预计每股收益: ($0.58)，当前市值: $
-	1\,763\,755\,010。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=AI \n在富途查看
-	：https://www.futunn.com/hk/stock/AI-US 
+DESCRIPTION:财务季度：Oct/2026。\n代码：AI，公司：C3.ai，行
+	业: 软件。\n预计每股收益: ($0.58)，当前市值: $1\,763\,755\,
+	010。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=AI \n在
+	富途查看：https://www.futunn.com/hk/stock/AI-US 
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 BEGIN:VALARM
@@ -134,13 +142,14 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ktPNI-h7pmeOHVLBmIS4F
+UID:xR5C7lj2VnYwtPTHtgucB
 SUMMARY:ORACLE 盘后发布财报
-DTSTAMP:20261213T193052Z
+DTSTAMP:20261214T212854Z
 DTSTART;VALUE=DATE:20261214
-DESCRIPTION:财务季度：Nov/2026。\n代码：ORCL，公司：ORACLE，行业: N/A。\n预计每股收益: $1.56，当前市值:
-	 $292\,576\,690\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=ORCL \
-	n在富途查看：https://www.futunn.com/hk/stock/ORCL-US 
+DESCRIPTION:财务季度：Nov/2026。\n代码：ORCL，公司：ORACLE，
+	行业: N/A。\n预计每股收益: $1.56，当前市值: $293\,846\,680\,
+	000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=ORCL \n
+	在富途查看：https://www.futunn.com/hk/stock/ORCL-US 
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 BEGIN:VALARM
